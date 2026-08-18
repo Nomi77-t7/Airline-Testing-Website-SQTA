@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ic_email_sobre</title>
+    <g id="ic_email_sobre" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M20,4 C21.1045704,4 22,4.89543056 22,6 L22,18 C22,19.1045694 21.1045704,20 20,20 L4,20 C2.89543104,20 2,19.1045694 2,18 L2,6 L2,6 C2,4.89543056 2.89543056,4 4,4 L20,4 Z M20,7.86850476 L12,13.2018394 L4,7.86850739 L4,18 L20,18 L20,7.86850476 Z M19.1972046,6 L4.80279016,6 L12,10.7981381 L19.1972046,6 Z" id="basic-/-mail" fill="#8A94AC"></path>
+    </g>
+</svg>

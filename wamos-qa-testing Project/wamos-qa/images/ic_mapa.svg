@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ic_mapa</title>
+    <g id="ic_mapa" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M15.9230843,1.89221191 L22,4.32297826 L22,20.4770451 L16.0769157,18.107811 L9.10793829,22.0900841 L2,19.7207699 L2,3.61258531 L8.89206171,5.90993929 L15.9230843,1.89221191 Z M4,6.38743687 L4,18.2792511 L8,19.6125851 L8,7.72077036 L4,6.38743687 Z M14,5.29461956 L10,7.58033371 L10,19.2768307 L14,16.9911165 L14,5.29461956 Z M16.0769157,4.1078105 L16,4.15176225 L16,15.9229784 L20,17.5229778 L20,5.67704415 L16.0769157,4.1078105 Z" id="basic-/-map" fill="#8A94AC"></path>
+    </g>
+</svg>

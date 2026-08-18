@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64px" height="64px" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ic_bola_flecha_derecha</title>
+    <g id="ASSETS" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ic_bola_flecha_derecha">
+            <rect id="Rectangle" fill-opacity="0.53" fill="#FFFFFF" x="0" y="0" width="63.3043478" height="64" rx="31.6521739"></rect>
+            <polyline id="Path" stroke="#2E2E3D" stroke-width="2" points="28.3994949 20.7989899 39.3994949 31.7989899 28.3994949 42.7989899"></polyline>
+        </g>
+    </g>
+</svg>
